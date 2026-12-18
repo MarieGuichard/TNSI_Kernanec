@@ -1,6 +1,6 @@
 # Exercices: Les processus. 
 
-**Exercice 1:** Bac. 
+**Exercice 1:**
 
 Les parties A et B peuvent être traitées indépendamment.
 
@@ -77,7 +77,7 @@ Exemple: le SGBD mobilise la donnée D4 et est en attente de la donnée D5.
 
 
 
-**Exercice 2:** Bac
+**Exercice 2:** 
 
 Cet exercice pourra utiliser des commandes de systèmes d'exploitation de type UNIX telles que `cd, ls, mkdir,rm,rmd,mv,cat`
 
@@ -170,7 +170,7 @@ Reproduire le tableau ci-dessous sur la copie et indiquer dans chacune des cases
 
 b. Proposer un ordre d'exécution des instructions élémentaires sans interblocage. 
 
-#### Exercice 3: bac
+#### Exercice 3:
 
 Les parties A et B peuvent être traitées indépendamment.  
 
