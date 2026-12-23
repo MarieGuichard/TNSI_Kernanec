@@ -14,9 +14,11 @@ L’origine de l’interblocage est l’accès exclusif à certaines ressources.
 
 
 
- ### Exemple 2: 
+ ### Exercice 2: 
 
-Sur une route à deux sens, des travaux occupent la moitié de la route. Des véhicules roulant dans les deux sens se sont engagés simultanément et se retrouvent face à face. Plusieurs véhicules les ont suivis ; plus personne ne peut reculer. Le véhicule venant de la gauche occupe la partie de la route dont l’accès serait nécessaire au véhicule venant de la droite et inversement.
+Sur une route à deux sens, des travaux occupent la moitié de la route. Des véhicules roulant dans les deux sens se sont engagés simultanément. 
+1. Indiquer pourquoi les véhicules engagés se retrouvent dans une situation d'interblocage.
+2. Quelles solutions peut on trouver pour éviter une telle situation ? 
 
 
 
