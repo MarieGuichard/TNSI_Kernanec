@@ -178,7 +178,7 @@ On rappelle qu’un processus peut-être soit élu, soit bloqué, soit prêt.
 
 élu, bloqué, prêt, élection, blocage, déblocage.
 
-![](F:\lycee\T NSI\Les processus\img1_ex_2_sujetsbac.jpg)
+![](LesProcessus/IMG/img1_ex_2_sujetsbac.jpg)
 
 Figure 1. Schéma processus
 
@@ -200,7 +200,7 @@ Le tableau ci-dessous présente les instants d’arrivées et les durées d’ex
 
 4. Recopier et compléter, à l’aide du tableau, le schéma ci-dessous avec les processus P1 à P4 en utilisant la règle du « premier arrivé premier servi ».
 
-   ![](F:\lycee\T NSI\Les processus\img2_ex_2_sujetsbac.jpg)
+   ![](LesProcessus/IMG/img2_ex_2_sujetsbac.jpg)
 
 ​				Figure 2. Utilisation du processeur
 
