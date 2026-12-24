@@ -178,7 +178,7 @@ On rappelle qu’un processus peut-être soit élu, soit bloqué, soit prêt.
 
 élu, bloqué, prêt, élection, blocage, déblocage.
 
-![](LesProcessus/IMG/img1_ex_2_sujetsbac.jpg)
+![](/LesProcessus/IMG/img1_ex_2_sujetsbac.jpg)
 
 Figure 1. Schéma processus
 
