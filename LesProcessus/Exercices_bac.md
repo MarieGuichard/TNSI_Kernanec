@@ -200,7 +200,7 @@ Le tableau ci-dessous présente les instants d’arrivées et les durées d’ex
 
 4. Recopier et compléter, à l’aide du tableau, le schéma ci-dessous avec les processus P1 à P4 en utilisant la règle du « premier arrivé premier servi ».
 
-   ![](LesProcessus/IMG/img2_ex_2_sujetsbac.jpg)
+   ![](/LesProcessus/IMG/img2_ex_2_sujetsbac.jpg)
 
 ​				Figure 2. Utilisation du processeur
 
